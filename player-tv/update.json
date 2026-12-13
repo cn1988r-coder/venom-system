@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.0.10",
   "apkUrl": "https://raw.githubusercontent.com/cn1988r-coder/venom-system/main/player-tv/player-tv.apk",
-  "notes": "Correcoes: botao voltar no player, categorias trocando certo (TV e filmes), freio nos pedidos ao servidor (erro HTTP 429), favoritos e guia de programacao em cache."
+  "notes": "Menu de canais no OK (canais da grade, Filmes e Series). Seta para baixo uma vez mostra as informacoes do canal; duas vezes troca o canal. Foco da barra corrigido: da pra chegar no favorito e trocar SD/HD/FHD. Velocidade so aparece junto das informacoes do canal."
 }
