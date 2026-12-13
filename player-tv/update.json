@@ -1,0 +1,6 @@
+{
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/cn1988r-coder/venom-system/main/player-tv/player-tv.apk",
+  "notes": "Correcoes: botao voltar no player, categorias trocando certo (TV e filmes), freio nos pedidos ao servidor (erro HTTP 429), favoritos e guia de programacao em cache."
+}
