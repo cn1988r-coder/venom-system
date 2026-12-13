@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "apkUrl": "https://raw.githubusercontent.com/cn1988r-coder/venom-system/main/player-tv/player-tv.apk",
-  "notes": "Menu de canais no OK (canais da grade, Filmes e Series). Seta para baixo uma vez mostra as informacoes do canal; duas vezes troca o canal. Foco da barra corrigido: da pra chegar no favorito e trocar SD/HD/FHD. Velocidade so aparece junto das informacoes do canal."
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/cn1988r-coder/venom-system/main/player-tv/player-tv-1.0.11.apk",
+  "notes": "Atualizacao pelo app corrigida (sem cache velho). Series com todas as temporadas: tela de detalhes com cartaz, sinopse, temporadas e episodios; dentro do player, duas vezes pra baixo abre temporadas e episodios. Cartazes em 2:3 e abertura mais rapida."
 }
