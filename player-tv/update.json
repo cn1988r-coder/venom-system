@@ -1,6 +1,0 @@
-{
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/cn1988r-coder/venom-system/main/player-tv/player-tv-1.0.11.apk",
-  "notes": "Atualizacao pelo app corrigida (sem cache velho). Series com todas as temporadas: tela de detalhes com cartaz, sinopse, temporadas e episodios; dentro do player, duas vezes pra baixo abre temporadas e episodios. Cartazes em 2:3 e abertura mais rapida."
-}
